@@ -1,94 +1,132 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><title>Портфолио Seven Design</title>
-<meta name="claude:search" content="Портфолио моушн- и SMM-дизайнера Seven Design: рекламные рилсы, посты для соцсетей, анимация логотипов, принты, персонажи и 3D, контакты в Instagram, TikTok и Telegram. Работы играют прямо на странице, по нажатию открываются крупно со звуком. Красно-бело-чёрный сайт-витрина, designer portfolio.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Моушн и графика для соцсетей: рилсы, посты, логотипы, 3D.">
+<html lang="en"><head><meta charset="utf-8"><title>Seven Design portfolio</title>
+<meta name="claude:search" content="Motion and social media design portfolio of Seven Design in English and Russian: promo reels, post sets, logo animation, prints, characters and 3D. Works play on the page and open full size with sound. Black studio site with monospace type, a red accent and a rotating 3D ring of works.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<meta name="description" content="Motion and graphics for social media: reels, posts, logos, 3D.">
 <style>
+@font-face{font-family:Mono;src:url(fonts/JetBrainsMono.ttf);font-weight:100 800;font-display:swap}
 @font-face{font-family:Jost;src:url(fonts/Jost.ttf);font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--r:#e30613;--k:#0c0c0d;--w:#fff}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--w);color:var(--k);font:18px/1.5 Jost,"Segoe UI",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p,figure{margin:0}a{color:inherit}img,video{display:block;max-width:100%}
-h1{font-size:clamp(44px,6.3vw,96px);line-height:.98;letter-spacing:-.035em;font-weight:700}
-h2{font-size:clamp(34px,4.6vw,60px);line-height:1.04;letter-spacing:-.03em;font-weight:700}
-h3{font-size:21px;line-height:1.2;font-weight:600}
-.band{padding:clamp(52px,7vw,104px) max(18px,calc((100vw - 1320px)/2),4vw)}
-.k{background:var(--k);color:#fff}.r{background:var(--r);color:#fff}
-.head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:clamp(26px,3.4vw,48px)}
-.head p{max-width:56ch}
-nav{position:sticky;top:0;z-index:5;background:var(--r);color:#fff;display:flex;gap:6px 24px;align-items:center;padding:0 max(18px,4vw);overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;text-decoration:none;min-height:56px;display:flex;align-items:center;font-weight:500;font-size:17px}nav a:first-child{font-weight:700;font-size:21px;margin-right:auto;letter-spacing:-.02em}nav a:hover{text-decoration:underline;text-underline-offset:6px}
-#top{background:var(--r);color:#fff;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);height:min(820px,calc(100vh - 56px));min-height:560px;overflow:hidden;grid-template-rows:minmax(0,1fr)}
-#top>div:first-child{padding:36px 20px clamp(32px,5vw,72px) max(18px,4vw);display:flex;flex-direction:column;justify-content:flex-end;gap:26px}
-#top p{font-size:clamp(18px,1.7vw,23px);line-height:1.4;max-width:32ch}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:30px;background:#fff;color:var(--k);font:600 18px Jost,sans-serif;text-decoration:none;border:2px solid #fff;cursor:pointer}.btn.g{background:none;color:#fff}.btn:hover{background:var(--k);border-color:var(--k);color:#fff}
-#wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;transform:rotate(7deg) scale(1.14);transform-origin:20% 50%;align-items:start}
-#wall>div{display:grid;gap:14px}#wall>div:nth-child(2){margin-top:-200px}#wall>div:nth-child(3){margin-top:-60px}
-button.w{appearance:none;border:0;padding:0;background:#1a1a1c;display:block;width:100%;cursor:pointer;position:relative;overflow:hidden;border-radius:10px;aspect-ratio:var(--a,9/16)}
-button.w>*{width:100%;height:100%;object-fit:cover}button.w video{position:absolute;inset:0}
-button.w::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 0 #fff;transition:box-shadow .15s}button.w:hover::after{box-shadow:inset 0 0 0 4px var(--h,var(--r))}.r button.w,#top button.w{--h:#fff}
-:focus-visible{outline:3px solid var(--k);outline-offset:3px}.k :focus-visible,.r :focus-visible,nav :focus-visible,#top :focus-visible{outline-color:#fff}
-figcaption{padding-top:12px;font-size:16px;line-height:1.4}figcaption h3{margin-bottom:2px}
-.g{display:grid;gap:30px 18px}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.gap{margin-top:34px}
-.set{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,3fr);gap:18px 40px;align-items:end;padding-top:0;margin-top:44px}.set h3{font-size:34px;letter-spacing:-.02em}.set p{font-size:17px}.set .g{gap:12px}.set button.w{border-radius:6px}
-.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.logos .still{aspect-ratio:1;border-radius:10px;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);padding:13%}.still img{max-height:100%;object-fit:contain;width:100%;height:100%}
-.prints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,4vw,60px);align-items:center;margin-bottom:56px}.prints img{width:100%;aspect-ratio:1;object-fit:contain}
-.merch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr);gap:18px 18px;align-items:end}.merch>:last-child{padding-left:34px}.merch>div>p{margin-top:14px;max-width:40ch}
-ul{list-style:none;margin:0;padding:0}#order li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:4px 32px;padding:20px 0;border-top:2px solid var(--k);align-items:baseline}#order li b{font-size:clamp(22px,2.3vw,30px);font-weight:600;line-height:1.15;letter-spacing:-.015em}
-#contact{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:end}#contact h2{font-size:clamp(42px,7vw,100px);line-height:.98}#contact img{width:min(300px,70%);justify-self:end}#contact p{margin:24px 0;max-width:46ch;font-size:20px}
-footer{background:var(--k);color:#d0d0d2;padding:22px max(18px,4vw);font-size:15px}
-dialog{border:0;padding:0;background:none;max-width:100vw;max-height:100vh;margin:auto;overflow:visible}dialog::backdrop{background:#0c0c0df2}
-#stage>*{max-width:94vw;max-height:86vh;border-radius:8px}#stage video{width:auto;height:86vh;object-fit:contain}#stage video.wide{width:min(94vw,1280px);height:auto}#stage video.sq{width:min(94vw,80vh);height:auto}#stage img{height:86vh;width:auto;object-fit:contain}
-#bar{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#fff;padding-top:8px}#bar span{font-weight:600}#bar div{display:flex;gap:8px}#bar button{width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}#bar button:hover{background:var(--r);border-color:var(--r)}#bar svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:860px){
-#top{grid-template-columns:1fr;grid-template-rows:auto;height:auto;min-height:0}#top>div:first-child{padding:34px 18px 10px}#wall{height:400px;transform:rotate(5deg) scale(1.1);overflow:visible;transform-origin:50% 50%;align-items:start;margin-top:74px}#wall>div:nth-child(2){margin-top:-30px}#wall>div:nth-child(3){margin-top:30px}
-.head,.set,#contact{grid-template-columns:1fr}.g5,.g4{grid-template-columns:repeat(6,minmax(0,1fr))}.g5>*{grid-column:span 2}.g5>:nth-child(n+4){grid-column:span 3}.g4>*{grid-column:span 3}
-.merch{grid-template-columns:1fr 1fr}.merch>:last-child{grid-column:1/-1;padding:0;order:-1;margin-bottom:12px}#contact img{justify-self:start}nav a:first-child{margin-right:8px}}
-@media(max-width:560px){.g5{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;scroll-padding-left:18px;gap:12px}.g5>*{flex:0 0 66%;scroll-snap-align:start}.g3.wide{grid-template-columns:1fr}#motion .g3{grid-template-columns:1fr 1fr}.logos{grid-template-columns:1fr 1fr}.logos>:last-child{grid-column:1/-1}.logos .still{aspect-ratio:2;padding:8%}.prints{grid-template-columns:1fr 1fr}#order li{grid-template-columns:1fr}.set .g{gap:8px}.btn{padding:0 22px}}
+@font-face{font-family:Unb;src:url(fonts/Unbounded.ttf);font-weight:200 900;font-display:swap}
+:root{color-scheme:dark;--r:#ff2d1a;--g:#8f8f93;--p:24px;--side:26px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:60px;background:#000}
+body{margin:0;background:#000;color:#fff;font:16px/1.45 Jost,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}img,video{display:block;max-width:100%}
+h1,h2,h3,.m,nav,button,.btn,figcaption b{font-family:Mono,Consolas,monospace;text-transform:uppercase;font-weight:500}
+h1,h2{font-size:clamp(25px,2.9vw,44px);line-height:1.08;letter-spacing:-.03em}h1 span,h2 span{color:var(--g)}h2 em{font-style:normal;color:var(--r)}
+.m{font-size:13px;line-height:1.3}
+.tag{display:flex;align-items:center;gap:8px;color:var(--r);margin-bottom:26px}.tag::before{content:"7";width:17px;height:17px;background:var(--r);color:#000;display:grid;place-items:center;font-weight:800;font-size:12px}
+section,footer{padding:clamp(64px,8vw,120px) var(--p);position:relative}
+#side{display:none}
+@media(min-width:901px){body{padding-right:var(--side)}#side{position:fixed;z-index:9;right:0;top:0;bottom:0;width:var(--side);background:#fff;color:#000;display:flex;justify-content:space-between;writing-mode:vertical-rl;align-items:center;padding-top:18px;font-size:12px;overflow:hidden}#side b{width:100%;height:var(--side);background:var(--r);writing-mode:horizontal-tb;display:grid;place-items:center;font-weight:800}}
+header{position:fixed;z-index:8;top:0;left:0;right:0;padding:0 var(--p);height:60px;display:flex;align-items:center;gap:26px;background:linear-gradient(#000 72%,#0000)}
+@media(min-width:901px){header{right:var(--side)}}
+header a{text-decoration:none}.logo{font-family:Unb;font-weight:800;font-size:16px;display:flex;gap:9px;align-items:center;margin-right:auto;min-height:44px}.logo i{width:20px;height:20px;background:var(--r);color:#000;display:grid;place-items:center;font:800 14px Mono}
+nav{display:flex;gap:34px;font-size:13px}nav a{min-height:44px;display:flex;align-items:center}nav a:hover,.link:hover{color:var(--r)}
+.lang{display:flex;align-items:center;font-size:13px}.lang button{background:none;border:0;color:#fff;font-size:13px;min-width:38px;height:44px;padding:0;cursor:pointer;display:grid;place-items:center}.lang button span{padding:3px 6px}.lang button[aria-pressed=true] span{background:#fff;color:#000}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;background:var(--r);color:#000;text-decoration:none;font-size:13px;border:0;cursor:pointer;white-space:nowrap}.btn:hover{background:#fff}
+.link{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none}.link::after{content:"";flex:none;width:8px;height:8px;border:solid var(--r);border-width:2px 2px 0 0}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}#ring :focus-visible{outline-color:#000}
+#top{height:100svh;min-height:600px;padding:0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+#bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}#top::after{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 30%,#0009 70%,#000)}
+#top>div,#top>svg{position:relative;z-index:1}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(220px,31vw);gap:24px;align-items:end;padding:0 var(--p);margin-bottom:clamp(26px,5vh,56px)}.lead h1{margin-bottom:34px}.lead p{color:#d2d2d4;max-width:34ch}
+svg.word{display:block;width:100%;height:auto;fill:var(--r)}
+button.w{appearance:none;border:0;padding:0;margin:0;background:#141416;display:block;width:100%;cursor:pointer;position:relative;overflow:hidden;aspect-ratio:var(--a,9/16)}
+button.w>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}button.w::after{content:"+";position:absolute;right:0;top:0;width:34px;height:34px;background:var(--r);color:#000;display:grid;place-items:center;font-size:20px;opacity:0}button.w:hover::after,button.w:focus-visible::after{opacity:1}
+figcaption{padding-top:11px;color:var(--g);font-size:15px;line-height:1.35}figcaption b{display:block;color:#fff;font-size:13px;margin-bottom:3px}
+#case{display:grid;grid-template-columns:minmax(0,27vw) minmax(0,1fr) 74px;gap:24px;margin-top:44px;align-items:stretch}
+#info{display:flex;flex-direction:column}#info>p{color:#c6c6c9;max-width:46ch;margin:14px 0 22px}#info>.tag{margin:0 0 18px;color:var(--r)}#info .tag::before{display:none}#info .posts{margin-top:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}#info h3{font-size:clamp(25px,2.9vw,44px);line-height:1.05;letter-spacing:-.03em}
+#tabs{display:flex;flex-direction:column;gap:16px}#tabs button{background:none;border:0;color:var(--g);padding:0;cursor:pointer;font-size:13px;text-align:center}#tabs img{width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:6px;opacity:.4;border-bottom:3px solid #0000}#tabs [aria-pressed=true]{color:#fff}#tabs [aria-pressed=true] img,#tabs button:hover img{opacity:1}#tabs [aria-pressed=true] img{border-color:var(--r)}#tabs p{margin-top:auto;color:var(--g);text-align:center}#tabs p b{color:var(--r);font-weight:500}
+#ring{background:#fff;color:#000;overflow:hidden;padding-bottom:0}#ring h2 mark{background:var(--r);color:#000;padding:0 .18em}#stage3{height:clamp(400px,46vw,660px);perspective:1500px;display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none}#stage3:active{cursor:grabbing}
+#spin{position:relative;width:var(--cw);height:calc(var(--cw)*1.5);transform-style:preserve-3d;--cw:clamp(104px,14vw,200px)}#spin button{position:absolute;inset:0;border:0;padding:0;background:#ddd;cursor:pointer}#spin img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.g{display:grid;gap:34px 16px;margin-top:44px}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.still{aspect-ratio:1;background:#f1f1f1;padding:15%}.still img{width:100%;height:100%;object-fit:contain}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}.split>p{color:#c6c6c9;max-width:48ch;justify-self:end}
+#prints .g{gap:clamp(20px,4vw,64px)}#prints img{width:100%;aspect-ratio:1;object-fit:contain}
+#order ul{margin-top:44px}#order li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 24px;padding:22px 0;border-top:1px solid #3a3a3d;align-items:baseline}#order li b{font:500 clamp(18px,1.9vw,27px)/1.15 Mono,monospace;text-transform:uppercase;letter-spacing:-.02em}#order li span{color:#c6c6c9;max-width:56ch}#order li:hover b{color:var(--r)}
+footer{padding-bottom:0}.foot{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:40px 24px;margin-bottom:60px}.foot p{color:var(--g);margin-bottom:10px}.foot .big a{font-size:clamp(18px,2.3vw,34px);letter-spacing:-.03em;display:flex;width:fit-content;min-height:52px}.foot h2{margin-bottom:26px}.foot li a{min-height:40px;display:inline-flex;align-items:center;text-decoration:none}
+.fine{color:var(--g);font-size:14px;max-width:80ch;margin-bottom:34px}footer svg.word{margin:0 calc(var(--p)*-1);width:calc(100% + var(--p)*2)}
+dialog{border:0;padding:0;background:none;color:#fff;max-width:100vw;max-height:100vh;margin:auto;overflow:visible}dialog::backdrop{background:#000000ed}
+#show>*{max-width:94vw;max-height:84vh}#show video{width:auto;height:84vh;object-fit:contain}#show video.wide{width:min(94vw,1280px);height:auto}#show video.sq{width:min(94vw,78vh);height:auto}#show img{height:84vh;width:auto;object-fit:contain}
+#bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:8px}#bar div{display:flex;gap:6px}#bar button{width:46px;height:46px;background:#fff;color:#000;border:0;cursor:pointer;display:grid;place-items:center}#bar button:hover{background:var(--r)}#bar svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.4}
+@media(max-width:900px){:root{--p:16px}nav{display:none}header{gap:10px}.lead{grid-template-columns:1fr;gap:14px}.lead h1{margin-bottom:14px}.lead #pv{order:-1;width:62%}
+#case{grid-template-columns:minmax(0,38%) minmax(0,1fr) 66px;gap:16px}
+.g4{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.split>p{justify-self:start}.foot{grid-template-columns:1fr 1fr}.foot>:first-child{grid-column:1/-1}}
+@media(max-width:560px){#case{grid-template-columns:minmax(0,1fr) 66px;gap:14px}#info{grid-column:1/-1;order:3}#info .posts{margin-top:0}.g{gap:26px 12px}.wide3{grid-template-columns:1fr}#order li{grid-template-columns:1fr}.mark3{grid-template-columns:1fr 1fr}.mark3>:last-child{grid-column:1/-1}.mark3>:last-child .still{aspect-ratio:2;padding:8%}}
+html[lang=en] .ru{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<nav aria-label="Разделы"><a href="#top">Seven Design</a><a href="#reels">Рилсы</a><a href="#smm">SMM-графика</a><a href="#motion">Моушн</a><a href="#logos">Логотипы</a><a href="#merch">Мерч</a><a href="#world">Персонажи и 3D</a><a href="#contact">Контакты</a></nav>
-<header id="top"><div><h1>Моушн и&nbsp;графика для соцсетей</h1><p>Рилсы, посты, живые логотипы и 3D для брендов, которым нужно выделяться в ленте.</p><div class="btns"><a class="btn" href="https://instagram.com/se7en_dc">Написать @se7en_dc</a><a class="btn g" href="#reels">Смотреть работы</a></div></div><div id="wall"></div></header>
+<header><a class="logo" href="#top"><i>7</i>SE7EN</a><nav><a href="#cases" data-ru="Бренды">Brands</a><a href="#motion" data-ru="Моушн">Motion</a><a href="#logos" data-ru="Логотипы">Logos</a><a href="#world">3D</a><a href="#order" data-ru="Услуги">Services</a></nav><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en"><span>EN</span></button>/<button data-l="ru" lang="ru"><span>RU</span></button></div><a class="btn" href="#contact" data-ru="Написать">Get in touch</a></header>
+<div id="side" class="m" aria-hidden="true"><span data-ru="Seven Design / моушн и графика для соцсетей">Seven Design / motion and social media graphics</span><b>7</b></div>
 <main>
-<section class="band" id="reels"><div class="head"><h2>12&nbsp;секунд, чтобы запомнить бренд</h2><p>Рекламные рилсы на быстрой склейке. Логотип держит центр кадра, ритм идёт под бит, в финале оффер. Бренды вымышленные, это концепты для портфолио.</p></div><div class="g g5" data-g="ogon puls velvet britva zerno"></div></section>
-<section class="band" id="smm" style="background:#f1f1f1"><div class="head"><h2>Посты, которые держат один стиль</h2><p>Для тех же концепт-брендов: акция, настроение и вовлекающий пост. У каждого свой шрифт, цвет и интонация. Формат 1080 × 1350.</p></div>
-<div class="set"><div><h3>Огонь</h3><p>Бургерная. Крупный шрифт, красный с жёлтым, еда во весь кадр.</p></div><div class="g g3" data-i="ogon1 ogon2 ogon3"></div></div>
-<div class="set"><div><h3>Зерно</h3><p>Кофейня. Тёплые цвета, спокойный юмор, полезная инфографика.</p></div><div class="g g3" data-i="zerno1 zerno2 zerno3"></div></div>
-<div class="set"><div><h3>Пульс</h3><p>Фитнес-клуб. Кислотный лайм, чёрный и короткие фразы.</p></div><div class="g g3" data-i="puls1 puls2 puls3"></div></div>
-<div class="set"><div><h3>Обложки</h3><p>Рубрика «А ты знал?!»: сетка профиля и обложки на двух языках.</p></div><div class="g g3" data-i="znal znal1 znal2" data-a="4/5"></div></div></section>
-<section class="band k" id="motion"><div class="head"><h2>Одна идея на&nbsp;ролик</h2><p>Точка, фонарь, маятник или стрела ведут зрителя от первого кадра до контакта.</p></div><div class="g g3" data-g="tochka fonar chasy bubbles subscribe vintage"></div></section>
-<section class="band" id="logos"><div class="head"><h2>Логотипы, которые оживают</h2><p>Знак, маскот и анимация для заставки, сторис или начала стрима.</p></div><div class="logos"><div data-g="pitbull"></div><div data-g="hanaichi"></div><figure><div class="still" style="background:#f1f1f1"><img src="img/vectority.webp" alt="Красный знак V программы Vectority" loading="lazy"></div><figcaption><h3>Vectority</h3>Знак для графического редактора</figcaption></figure></div></section>
-<section class="band k" id="merch"><div class="prints"><img src="img/arcade.webp" alt="Принт Press Start" loading="lazy"><img src="img/neon.webp" alt="Принт Neon City" loading="lazy"><img src="img/horror.webp" alt="Принт Midnight" loading="lazy"><img src="img/space.webp" alt="Принт Deep Space" loading="lazy"></div><div class="merch"><div data-g="merch"></div><div data-g="newyear"></div><div><h2>От принта до рекламы мерча</h2><p>Рисую принты с полутонами под DTF-печать, показываю их на одежде и собираю ролик для продаж. Примеры для Cap.xana.</p></div></div></section>
-<section class="band" id="world"><div class="head"><h2>Персонажи и 3D</h2><p>Мультсериалы, объясняющие ролики и сцены в Blender.</p></div><div class="g g4" data-g="zone dino heart sun"></div><div class="g g3 wide gap" data-g="car baku blocky"></div></section>
-<section class="band" id="order" style="background:#f1f1f1"><div class="head"><h2>Что можно заказать</h2><p>Тексты и озвучка на русском, азербайджанском и английском.</p></div><ul><li><b>Рилс для бренда</b><span>Сценарий, монтаж, анимация текста, звук и обложка. Вертикаль 1080 × 1920.</span></li><li><b>Пакет постов</b><span>Единый стиль, шаблоны, акции, карусели и обложки рубрик.</span></li><li><b>Логотип и его анимация</b><span>Знак в векторе, версии для светлого и тёмного фона, заставка.</span></li><li><b>Принты и мокапы</b><span>Макет под печать, показ на одежде, ролик с товаром.</span></li><li><b>Персонаж или 3D-сцена</b><span>Герой для серии роликов, сцена или предмет в Blender.</span></li></ul></section>
+<section id="top"><video id="bg" src="l/hero.mp4" poster="p/hero.jpg" muted loop playsinline aria-hidden="true"></video>
+<div class="lead"><div><h1 data-ru="Сначала идея.&lt;br&gt;&lt;span&gt;Потом движение.&lt;/span&gt;">First, an idea.<br><span>Then it moves.</span></h1><p data-ru="Моушн и графика для соцсетей: рилсы, посты, живые логотипы и 3D.">Motion and graphics for social media: reels, posts, living logos and 3D.</p></div><a class="link m" href="#cases" data-ru="Смотреть работы">View the work</a><div id="pv"></div></div>
+<svg class="word" viewBox="0 0 1000 215" role="img" aria-label="SE7EN"><text x="0" y="213">SE7EN</text></svg></section>
+<section id="cases"><p class="tag m" data-ru="Концепт-бренды">Concept brands</p><div class="split"><h2 data-ru="Один бренд.&lt;br&gt;Рилс и &lt;em&gt;три поста&lt;/em&gt;">One brand.<br>A reel and <em>three posts</em></h2><p data-ru="Бренды вымышлены для портфолио. У каждого свой шрифт, цвет и интонация, одинаковые в видео и в ленте.">These brands are invented for the portfolio. Each has its own type, colour and tone, the same in video and in the feed.</p></div><div id="case"><div id="reel"></div><div id="info" aria-live="polite"></div><div id="tabs"></div></div></section>
+<section id="ring"><p class="tag m" data-ru="Подход">Approach</p><h2 data-ru="Один кадр должен&lt;br&gt;остановить &lt;mark&gt;палец&lt;/mark&gt;">One frame has to<br>stop the <mark>scroll</mark></h2><div id="stage3"><div id="spin"></div></div></section>
+<section id="motion"><p class="tag m" data-ru="Моушн">Motion</p><div class="split"><h2 data-ru="Одна идея&lt;br&gt;&lt;em&gt;на ролик&lt;/em&gt;">One idea<br><em>per video</em></h2><p data-ru="Точка, фонарь, маятник или стрела ведут зрителя от первого кадра до контакта.">A dot, a torch, a pendulum or an arrow leads the viewer from the first frame to the contact.</p></div><div class="g g4" data-g="tochka fonar chasy bubbles subscribe vintage velvet britva"></div></section>
+<section id="logos" style="padding-top:0"><p class="tag m" data-ru="Логотипы и обложки">Logos</p><h2 data-ru="Знаки,&lt;br&gt;которые &lt;em&gt;оживают&lt;/em&gt;">Marks that<br><em>come alive</em></h2><div class="g g3 mark3"><div data-g="pitbull"></div><div data-g="hanaichi"></div><figure><div class="still"><img src="img/vectority.webp" alt="Vectority" loading="lazy"></div><figcaption><b>Vectority</b><span data-ru="Знак для графического редактора">Mark for a graphics editor</span></figcaption></figure></div><div class="g g3 ru" data-i="znal znal1 znal2"></div><p class="fine ru" style="margin:14px 0 0" data-ru="Рубрика «А ты знал?!»: сетка профиля и обложки на русском и азербайджанском.">“Did you know?!” series: profile grid and covers in Russian and Azerbaijani.</p></section>
+<section id="prints" style="padding-top:0"><p class="tag m" data-ru="Принты">Prints</p><h2 data-ru="Полутон&lt;br&gt;&lt;em&gt;под DTF-печать&lt;/em&gt;">Halftone art<br><em>for DTF printing</em></h2><div class="g g4"><img src="img/arcade.webp" alt="Press Start" loading="lazy"><img src="img/neon.webp" alt="Neon City" loading="lazy"><img src="img/horror.webp" alt="Midnight" loading="lazy"><img src="img/space.webp" alt="Deep Space" loading="lazy"></div></section>
+<section id="world" style="padding-top:0"><p class="tag m" data-ru="Персонажи и 3D">Characters and 3D</p><div class="split"><h2 data-ru="Миры&lt;br&gt;&lt;em&gt;с нуля&lt;/em&gt;">Worlds<br><em>from scratch</em></h2><p data-ru="Мультфильмы, объясняющие ролики и сцены в Blender.">Cartoons, explainers and Blender scenes.</p></div><div class="g g3 wide3" data-g="car baku blocky"></div><div class="g g4" data-g="zone dino heart sun"></div></section>
+<section id="order" style="padding-top:0"><p class="tag m" data-ru="Услуги">Services</p><h2 data-ru="Что можно&lt;br&gt;&lt;em&gt;заказать&lt;/em&gt;">What you<br><em>can order</em></h2><ul>
+<li><b data-ru="Рилс для бренда">Brand reel</b><span data-ru="Сценарий, монтаж, анимация текста, звук и обложка. Вертикаль 1080 × 1920.">Script, edit, animated type, sound and cover. Vertical, 1080 × 1920.</span></li>
+<li><b data-ru="Пакет постов">Post set</b><span data-ru="Единый стиль, шаблоны, акции, карусели и обложки рубрик.">One style, templates, offers, carousels and series covers.</span></li>
+<li><b data-ru="Логотип и анимация">Logo and animation</b><span data-ru="Знак в векторе, версии для светлого и тёмного фона, заставка.">Vector mark, light and dark versions, animated intro.</span></li>
+<li><b data-ru="Принты и мокапы">Prints and mockups</b><span data-ru="Макет под печать и показ на одежде.">Print-ready artwork and a preview on garments.</span></li>
+<li><b data-ru="Персонаж или 3D">Character or 3D</b><span data-ru="Герой для серии роликов, сцена или предмет в Blender.">A hero for a video series, a scene or an object in Blender.</span></li></ul></section>
 </main>
-<section class="band r" id="contact"><div><h2>Расскажите о&nbsp;своём бренде</h2><p>Напишите, что продаёте, для какой соцсети нужна графика и к какому дню.</p><div class="btns"><a class="btn" href="https://instagram.com/se7en_dc">Instagram @se7en_dc</a><a class="btn" href="https://www.tiktok.com/@se7en_dc">TikTok @se7en_dc</a><a class="btn" href="https://t.me/se7en_dc">Telegram @se7en_dc</a></div></div><img src="img/logo.webp" alt="Логотип Seven Design Company"></section>
-<footer>Seven Design Company. «Огонь», «Зерно», «Пульс», Velvet и «Бритва» вымышлены. Фото и видео для концептов: Pixabay. Модель машины и окружение в 3D-сцене: CC0.</footer>
-<dialog id="box" aria-label="Просмотр работы"><div id="stage"></div><div id="bar"><span id="cap"></span><div><button id="prev" aria-label="Предыдущая"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Следующая"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button id="close" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></div></dialog>
+<footer id="contact"><p class="tag m" data-ru="Есть идея?">Got an idea?</p><div class="foot"><div class="big"><h2 data-ru="Расскажите&lt;br&gt;о своём бренде">Tell me about<br>your brand</h2><a class="link m" href="https://t.me/se7en_dc">Telegram @se7en_dc</a><a class="link m" href="https://instagram.com/se7en_dc">Instagram @se7en_dc</a><a class="link m" href="https://www.tiktok.com/@se7en_dc">TikTok @se7en_dc</a></div><div><p data-ru="Что написать">What to send</p><ul><li data-ru="Что вы продаёте">What you sell</li><li data-ru="Для какой соцсети">Which social network</li><li data-ru="К какому дню">Your deadline</li></ul></div><div><p data-ru="Разделы">Sections</p><ul class="m"><li><a href="#cases" data-ru="Бренды">Brands</a></li><li><a href="#motion" data-ru="Моушн">Motion</a></li><li><a href="#logos" data-ru="Логотипы">Logos</a></li><li><a href="#world">3D</a></li><li><a href="#order" data-ru="Услуги">Services</a></li></ul></div></div><p class="fine" data-ru="© 2026 Seven Design. Бренды «Огонь», «Зерно», «Пульс», Velvet и «Бритва» вымышлены. Фото и видео для концептов: Pixabay. Модель машины и окружение в 3D-сцене: CC0.">© 2026 Seven Design. Ember, Grain, Pulse, Velvet and Razor are invented brands. Photos and footage in the concepts: Pixabay. Car model and surroundings in the 3D scene: CC0.</p><svg class="word" viewBox="0 0 1000 215" aria-hidden="true"><text x="0" y="213">SE7EN</text></svg></footer>
+<dialog id="box" aria-label="Work"><div id="show"></div><div id="bar"><span id="cap" class="m"></span><div><button id="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></div></dialog>
 <script>{
-const V={ogon:['Огонь','Бургерная, концепт'],puls:['Пульс','Фитнес-клуб, концепт'],velvet:['Velvet','Салон красоты, концепт'],britva:['Бритва','Барбершоп, концепт'],zerno:['Зерно','Кофейня, концепт'],
-tochka:['Точка','Красная точка показывает все услуги студии'],fonar:['Фонарь','Луч света открывает слова'],chasy:['Часы','Маятник стирает вопрос и пишет ответ'],bubbles:['Пузырьки','Восклицательный знак стреляет буквами'],subscribe:['Стрела','Прыгает по буквам, и каждая отвечает по-своему'],vintage:['Винтаж','Промо дизайн-студии в духе старой печати'],dtf:['DTF и полутон','Реклама печати на одежде'],
-pitbull:['Never Give Up','Оживление готового рисунка','1/1'],hanaichi:['Hanaichi','Анимация готового логотипа','1/1'],merch:['Игры и кино','Ролик с принтами'],newyear:['Новый год','Праздничная реклама печати'],
-zone:['The Zone','3D-история в блочном мире'],dino:['Did you know?','Познавательный мультфильм, фрагмент'],heart:['Сердце','Мультфильм о теле человека, фрагмент'],sun:['What if','Объясняющая графика, фрагмент'],car:['Ночной город','Освещение, материалы и камера в Blender','16/9'],baku:['Баку ночью','3D-сцена с Пламенными башнями','16/9'],blocky:['Блочный мир','Игровая 3D-анимация','16/9']};
-const I={ogon1:'Огонь: комбо-обед',ogon2:'Огонь: картошка',ogon3:'Огонь: опрос',zerno1:'Зерно: акция',zerno2:'Зерно: выпечка',zerno3:'Зерно: инфографика',puls1:'Пульс: первая тренировка',puls2:'Пульс: расписание',puls3:'Пульс: мотивация',znal:'А ты знал?!: сетка профиля',znal1:'А ты знал?!: обложка 1',znal2:'А ты знал?!: обложка 2'};
+// id: [title en, title ru, note en, note ru, ratio]
+const V={ogon:['Ember','Огонь','Burger bar','Бургерная'],zerno:['Grain','Зерно','Coffee shop','Кофейня'],puls:['Pulse','Пульс','Fitness club','Фитнес-клуб'],velvet:['Velvet','Velvet','Beauty studio, concept','Салон красоты, концепт'],britva:['Razor','Бритва','Barbershop, concept','Барбершоп, концепт'],
+tochka:['The dot','Точка','A red dot shows every service of the studio','Красная точка показывает все услуги студии'],fonar:['The torch','Фонарь','A beam of light reveals the words','Луч света открывает слова'],chasy:['The clock','Часы','A pendulum wipes the question and writes the answer','Маятник стирает вопрос и пишет ответ'],bubbles:['Bubbles','Пузырьки','An exclamation mark shoots letters','Восклицательный знак стреляет буквами'],subscribe:['The arrow','Стрела','It jumps across letters and each one reacts','Прыгает по буквам, и каждая отвечает по-своему'],vintage:['Vintage','Винтаж','Design studio promo in old print style','Промо дизайн-студии в духе старой печати'],
+pitbull:['Never Give Up','Never Give Up','Existing artwork brought to life','Оживление готового рисунка','1/1'],hanaichi:['Hanaichi','Hanaichi','Animation of an existing logo','Анимация готового логотипа','1/1'],
+zone:['The Zone','The Zone','3D story in a block world','3D-история в блочном мире'],dino:['Did you know?','Did you know?','Educational cartoon, excerpt','Познавательный мультфильм, фрагмент'],heart:['The heart','Сердце','Cartoon about the human body, excerpt','Мультфильм о теле человека, фрагмент'],sun:['What if','What if','Explainer graphics, excerpt','Объясняющая графика, фрагмент'],
+car:['Night city','Ночной город','Lighting, materials and camera in Blender','Освещение, материалы и камера в Blender','16/9'],baku:['Baku at night','Баку ночью','3D scene with the Flame Towers','3D-сцена с Пламенными башнями','16/9'],blocky:['Block world','Блочный мир','Game-style 3D animation','Игровая 3D-анимация','16/9']};
+const CASES={ogon:['Big type, red and yellow, food across the whole frame.','Крупный шрифт, красный с жёлтым, еда во весь кадр.'],zerno:['Warm colours, quiet humour and useful infographics.','Тёплые цвета, спокойный юмор, полезная инфографика.'],puls:['Acid lime, black and short phrases.','Кислотный лайм, чёрный и короткие фразы.']};
+const POSTS={ogon1:['combo lunch','комбо-обед'],ogon2:['fries','картошка'],ogon3:['poll','опрос'],zerno1:['offer','акция'],zerno2:['pastry','выпечка'],zerno3:['infographic','инфографика'],puls1:['first workout','первая тренировка'],puls2:['schedule','расписание'],puls3:['motivation','мотивация']};
+const COV={znal:['Did you know?!: profile grid','А ты знал?!: сетка профиля'],znal1:['Did you know?!: cover 1','А ты знал?!: обложка 1'],znal2:['Did you know?!: cover 2','А ты знал?!: обложка 2']};
+const EN=new Set('ogon zerno puls velvet britva tochka fonar chasy subscribe vintage'.split(' ')); // works that have an English version
+const RING='ogon fonar zone puls bubbles vintage dino zerno tochka heart velvet chasy'.split(' ');
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const card=k=>`<button class="w" data-v="${k}" style="--a:${V[k][2]||'9/16'}" aria-label="Смотреть: ${V[k][0]}"><img src="p/${k}.jpg" alt="" loading="lazy"><video data-src="l/${k}.mp4" muted loop playsinline preload="none"></video></button>`;
-$$('[data-g]').forEach(g=>g.innerHTML=g.dataset.g.split(' ').map(k=>`<figure>${card(k)}<figcaption><h3>${V[k][0]}</h3>${V[k][1]}</figcaption></figure>`).join(''));
-$$('[data-i]').forEach(g=>g.innerHTML=g.dataset.i.split(' ').map(k=>`<button class="w" data-p="${k}" style="--a:4/5" aria-label="Открыть: ${I[k]}"><img src="img/${k}.${/^znal/.test(k)?'webp':'jpg'}" alt="${I[k]}" loading="lazy"></button>`).join(''));
-$('#wall').innerHTML=[['zone','ogon'],['puls','dtf','bubbles'],['dino','tochka']].map(c=>`<div>${c.map(card).join('')}</div>`).join('');
+let lang='en',cur='ogon';const n=()=>lang=='ru'?1:0;
+const f=k=>k+(lang=='en'&&EN.has(k)?'_en':''),pic=k=>COV[k]?`img/${k}.webp`:`img/${k}${lang=='en'?'_en':''}.jpg`;
+const name=k=>COV[k]?COV[k][n()]:POSTS[k]?V[k.slice(0,-1)][n()]+': '+POSTS[k][n()]:V[k][n()];
+const card=k=>`<button class="w" data-v="${k}" style="--a:${V[k][4]||'9/16'}" aria-label="${name(k)}"><img src="p/${f(k)}.jpg" alt="" loading="lazy"><video data-src="l/${f(k)}.mp4" muted loop playsinline preload="none"></video></button>`;
+const post=k=>`<button class="w" data-p="${k}" style="--a:4/5" aria-label="${name(k)}"><img src="${pic(k)}" alt="${name(k)}" loading="lazy"></button>`;
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const seen=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'80px'});
-$$('button.w video').forEach(v=>{v.style.opacity=0;v.addEventListener('playing',()=>v.style.opacity=1,{once:true});if(!calm)seen.observe(v)});
-const box=$('#box'),stage=$('#stage');let list=[],at=0;
-const show=()=>{const b=list[at],k=b.dataset.v||b.dataset.p;stage.textContent='';let e;
- if(b.dataset.v){e=document.createElement('video');e.src=`v/${k}.mp4`;e.poster=`p/${k}.jpg`;e.controls=true;e.playsInline=true;e.className={'16/9':'wide','1/1':'sq'}[V[k][2]]||'';$('#cap').textContent=V[k][0]}
- else{e=document.createElement('img');e.src=b.querySelector('img').src;e.alt=I[k];$('#cap').textContent=I[k]}
- stage.append(e);if(!box.open)box.showModal();if(e.play)e.play().catch(()=>{})};
-const step=d=>{at=(at+d+list.length)%list.length;show()};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-v],[data-p]');if(!b)return;const s=b.closest('section');list=s?[...s.querySelectorAll('button.w')]:$$('#wall button.w');at=list.indexOf(b);show()});
+const seen=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on){if(!v.getAttribute('src'))v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'80px'});
+const live=root=>{if(!calm)root.querySelectorAll('button.w video').forEach(v=>{v.style.opacity=0;v.addEventListener('playing',()=>v.style.opacity=1,{once:true});seen.observe(v)})};
+const drawCase=()=>{const ks=Object.keys(CASES);$('#reel').innerHTML=card(cur);$('#info').innerHTML=`<p class="tag m">[${V[cur][2+n()]}]</p><h3>${V[cur][n()]}</h3><p>${CASES[cur][n()]}</p><div class="posts">${[1,2,3].map(i=>post(cur+i)).join('')}</div>`;
+ $('#tabs').innerHTML=ks.map(k=>`<button data-c="${k}" aria-pressed="${k==cur}"><img src="p/${f(k)}.jpg" alt="">${V[k][n()]}</button>`).join('')+`<p class="m"><b>${ks.indexOf(cur)+1}</b>/${ks.length}</p>`;live($('#reel'))};
+const draw=()=>{document.documentElement.lang=lang;document.title=lang=='ru'?'Портфолио Seven Design':'Seven Design portfolio';
+ $$('[data-ru]').forEach(e=>{e._en??=e.innerHTML;e.innerHTML=lang=='ru'?e.dataset.ru:e._en});
+ $$('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==lang));seen.disconnect();drawCase();
+ $$('[data-g]').forEach(g=>{g.innerHTML=g.dataset.g.split(' ').map(k=>`<figure>${card(k)}<figcaption><b>${V[k][n()]}</b>${V[k][2+n()]}</figcaption></figure>`).join('');live(g)});
+ $$('[data-i]').forEach(g=>g.innerHTML=g.dataset.i.split(' ').map(post).join(''));
+ $('#pv').innerHTML=card('car');live($('#pv'));
+ $('#spin').innerHTML=RING.map((k,i)=>`<button data-v="${k}" aria-label="${name(k)}" style="transform:rotateY(${i*360/RING.length}deg) translateZ(calc(var(--cw)*2.35))"><img src="p/${f(k)}.jpg" alt="" draggable="false"></button>`).join('')};
+const set=l=>{lang=l;try{localStorage.setItem('lang',l)}catch{}draw()};
+let start=new URLSearchParams(location.search).get('lang');if(!/^(en|ru)$/.test(start)){try{start=localStorage.getItem('lang')}catch{}}lang=start=='ru'?'ru':'en';draw();
+// giant word: fit the letters to the full width
+document.fonts.load('900 200px Unb','SE7EN').then(()=>{const c=document.createElement('canvas').getContext('2d');c.font='900 200px Unb';c.letterSpacing='-6px';const m=c.measureText('SE7EN'),w=m.actualBoundingBoxRight+m.actualBoundingBoxLeft,h=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent;
+ $$('svg.word').forEach(s=>{s.setAttribute('viewBox',`0 0 ${w} ${h*.93}`);const t=s.firstElementChild;t.setAttribute('x',m.actualBoundingBoxLeft);t.setAttribute('y',m.actualBoundingBoxAscent);t.setAttribute('style','font:900 200px Unb;letter-spacing:-6px')})});
+if(!calm)$('#bg').play().catch(()=>{});
+// 3D ring: slow spin, drag to turn
+let a=-12,v=0,drag=null,moved=0,on=false,last=0;const spin=$('#spin'),st=$('#stage3');
+const paint=()=>spin.style.transform=`rotateX(-7deg) rotateY(${a}deg)`;paint();
+const tick=t=>{if(!on)return;const d=Math.min(50,t-last);last=t;if(drag===null){a+=(calm?0:d*.009)+v;v*=.94}paint();requestAnimationFrame(tick)};
+const ringSeen=new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was){last=performance.now();requestAnimationFrame(tick)}});ringSeen.observe(st);
+st.addEventListener('pointerdown',e=>{drag=e.clientX;moved=0;v=0});addEventListener('pointermove',e=>{if(drag===null)return;const d=e.clientX-drag;drag=e.clientX;moved+=Math.abs(d);a+=d*.25;v=d*.12});['pointerup','pointercancel'].forEach(x=>addEventListener(x,()=>drag=null));
+st.addEventListener('click',e=>{if(moved>6){e.stopPropagation();e.preventDefault()}},true);
+// viewer
+const box=$('#box'),show=$('#show');let list=[],at=0;
+const open=()=>{const b=list[at],k=b.dataset.v||b.dataset.p;show.textContent='';let e;
+ if(b.dataset.v){e=document.createElement('video');e.src=`v/${f(k)}.mp4`;e.poster=`p/${f(k)}.jpg`;e.controls=true;e.playsInline=true;e.className={'16/9':'wide','1/1':'sq'}[V[k][4]]||''}else{e=document.createElement('img');e.src=pic(k);e.alt=name(k)}
+ $('#cap').textContent=name(k);show.append(e);if(!box.open)box.showModal();if(e.play)e.play().catch(()=>{})};
+const step=d=>{at=(at+d+list.length)%list.length;open()};
+document.addEventListener('click',e=>{const l=e.target.closest('[data-l]'),c=e.target.closest('[data-c]'),b=e.target.closest('[data-v],[data-p]');if(l)return set(l.dataset.l);if(c){cur=c.dataset.c;drawCase();$(`[data-c=${cur}]`).focus({preventScroll:true});return}if(!b)return;list=[...b.closest('section').querySelectorAll('[data-v],[data-p]')];at=list.indexOf(b);open()});
 $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);$('#close').onclick=()=>box.close();
-box.addEventListener('click',e=>{if(e.target==box)box.close()});box.addEventListener('close',()=>stage.textContent='');
+box.addEventListener('click',e=>{if(e.target==box)box.close()});box.addEventListener('close',()=>show.textContent='');
 box.addEventListener('keydown',e=>{if(e.target.tagName=='VIDEO')return;if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)});
 }</script></body></html>
